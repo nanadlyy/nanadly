@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nanadly</title>
+    <meta name="robots" content="noindex" />
+    <script>
+      /*
+        GitHub Pages has no server-side rewrite, so a direct hit on
+        /nanadly/about returns this page. It encodes the requested path into a
+        query string and bounces to the app's entry, which puts the real URL
+        back with history.replaceState before React Router reads it.
+
+        SEGMENTS is the number of path segments in the deploy base:
+        1 for the /nanadly/ project page, 0 for a user page or custom domain.
+      */
+      ;(function (l) {
+        var SEGMENTS = 1
+        var parts = l.pathname.slice(1).split('/')
+        var base = '/' + parts.slice(0, SEGMENTS).join('/') + (SEGMENTS ? '/' : '')
+        var rest = parts.slice(SEGMENTS).join('/')
+        l.replace(
+          l.protocol +
+            '//' +
+            l.host +
+            base +
+            '?/' +
+            rest.replace(/&/g, '~and~') +
+            (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+            l.hash,
+        )
+      })(window.location)
+    </script>
+  </head>
+  <body></body>
+</html>

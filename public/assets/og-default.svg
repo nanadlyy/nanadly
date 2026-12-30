@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <rect x="820" width="380" height="630" fill="#FCE3EB"/>
+  <g font-family="Syne, system-ui, sans-serif" fill="#231F20">
+    <text x="80" y="150" font-size="22" letter-spacing="7" font-weight="700" fill="#D91F36">THE ART OF CREATING</text>
+    <text x="78" y="285" font-size="104" font-weight="800" letter-spacing="-5">NANADLY</text>
+    <text x="80" y="360" font-size="36" font-family="Playfair Display, Georgia, serif" font-style="italic" fill="#D91F36">Nadiya Darma Rinanda</text>
+    <text x="80" y="432" font-size="24" font-family="Manrope, system-ui, sans-serif" fill="#231F20" opacity="0.7">Content Creator &#183; Creative Director</text>
+    <text x="80" y="476" font-size="24" font-family="Manrope, system-ui, sans-serif" fill="#231F20" opacity="0.5">Madiun, Indonesia</text>
+  </g>
+  <g stroke="#D91F36" stroke-width="10" stroke-linecap="round" fill="none" transform="translate(960 250) scale(1.5)">
+    <path d="M50 14v72"/><path d="M21 29c12 9 24 19 36 28"/><path d="M79 29c-12 9-24 19-36 28"/>
+    <path d="M18 70c13-4 26-9 39-14"/><path d="M82 70c-13-4-26-9-39-14"/>
+  </g>
+</svg>
