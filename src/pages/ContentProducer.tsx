@@ -23,6 +23,24 @@ import { CreativeOrnament } from '../components/shared/CreativeOrnament'
 import { Reveal } from '../components/motion/Reveal'
 import { VideoCard } from '../components/video/VideoCard'
 import { BrandCard } from '../components/portfolio/BrandCard'
+import { Lightbox, type LightboxImage } from '../components/shared/Lightbox'
+import { useState } from 'react'
+import type { ClientProfile } from '../data/clientProfiles'
+
+/** Turns any brand list into a lightbox gallery of its supplied previews. */
+function usePreviews(profiles: ClientProfile[]) {
+  const images: LightboxImage[] = profiles
+    .filter((p) => p.feedImage)
+    .map((p) => ({
+      src: p.feedImage!.src,
+      alt: p.feedImage!.alt,
+      title: p.name,
+      caption: `${p.handle} on Instagram`,
+    }))
+  const [index, setIndex] = useState<number | null>(null)
+  const open = (p: ClientProfile) => setIndex(images.findIndex((i) => i.title === p.name))
+  return { images, index, setIndex, open }
+}
 import { ContactCTA } from '../components/shared/ContactCTA'
 
 export default function ContentProducer() {
@@ -89,7 +107,7 @@ function Responsibilities() {
                 <h3 className="mt-2 font-display text-[clamp(1.25rem,2.4vw,1.75rem)] leading-tight font-extrabold tracking-[-0.035em]">
                   {group.title}
                 </h3>
-                <p className="mt-2 font-editorial text-base text-ink/55 italic">{group.caption}</p>
+                <p className="mt-2 font-editorial text-base text-ink/70 italic">{group.caption}</p>
                 <ul className="mt-5">
                   {group.items.map((item) => (
                     <li
@@ -106,7 +124,7 @@ function Responsibilities() {
         </div>
 
         <Reveal delay={0.12}>
-          <p className="mt-12 max-w-[64ch] text-xs leading-relaxed text-ink/50">
+          <p className="mt-12 max-w-[64ch] text-xs leading-relaxed text-ink/65">
             {producerDisclaimer}
           </p>
         </Reveal>
@@ -136,7 +154,7 @@ function SelectedContent() {
       <div className="shell relative">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
-            eyebrow="All In Kuliner — selected content"
+            eyebrow="All In Kuliner, selected content"
             title="Produced for"
             accent="@allinkuliner.id."
           />
@@ -144,9 +162,9 @@ function SelectedContent() {
             Selected All In Kuliner content
           </h2>
           <Reveal delay={0.1}>
-            <p className="max-w-[34ch] text-sm leading-relaxed text-ink/60">
-              Each cover opens Instagram’s official player on this page. View counts are shown
-              exactly as supplied.
+            <p className="max-w-[34ch] text-sm leading-relaxed text-ink/70">
+              Each cover plays through Instagram’s own player, right here. The view counts are
+              the real ones.
             </p>
           </Reveal>
         </div>
@@ -163,8 +181,8 @@ function SelectedContent() {
           <h3 className="font-display text-[clamp(1.125rem,2.2vw,1.5rem)] font-extrabold tracking-[-0.035em]">
             Additional projects
           </h3>
-          <p className="mt-1.5 text-sm text-ink/55">
-            No view counts were supplied for these, so none are shown.
+          <p className="mt-1.5 text-sm text-ink/70">
+            I don’t have the view figures for these, so none are shown.
           </p>
 
           <ul className="mt-7 grid grid-cols-3 gap-3 sm:gap-4 lg:grid-cols-5 xl:grid-cols-8">
@@ -185,6 +203,7 @@ function SelectedContent() {
  * ---------------------------------------------------------------- */
 
 function Platforms() {
+  const preview = usePreviews(mediaPlatforms)
   return (
     <section aria-labelledby="producer-platforms" className="py-section">
       <div className="shell">
@@ -202,11 +221,18 @@ function Platforms() {
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {mediaPlatforms.map((platform, i) => (
             <Reveal key={platform.id} delay={(i % 4) * 0.06} as="li" className="h-full">
-              <BrandCard profile={platform} />
+              <BrandCard profile={platform} onPreview={preview.open} />
             </Reveal>
           ))}
         </ul>
       </div>
+
+      <Lightbox
+        images={preview.images}
+        index={preview.index}
+        onClose={() => preview.setIndex(null)}
+        onIndex={preview.setIndex}
+      />
     </section>
   )
 }
@@ -216,6 +242,7 @@ function Platforms() {
  * ---------------------------------------------------------------- */
 
 function Brands() {
+  const preview = usePreviews(allInBrandGroups.flatMap((g) => g.brands))
   return (
     <section aria-labelledby="producer-brands" className="paper-grain bg-softpink py-section">
       <div className="shell">
@@ -233,7 +260,7 @@ function Brands() {
               <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {group.brands.map((brand, i) => (
                   <Reveal key={brand.id} delay={(g * 0.04 + i * 0.06)} as="li" className="h-full">
-                    <BrandCard profile={brand} />
+                    <BrandCard profile={brand} onPreview={preview.open} />
                   </Reveal>
                 ))}
               </ul>
@@ -245,13 +272,20 @@ function Brands() {
           <p className="mt-10 font-editorial text-[clamp(1.5rem,3vw,2.25rem)] text-cherry italic">
             {andManyMore}
           </p>
-          <p className="mt-5 max-w-[64ch] text-xs leading-relaxed text-ink/50">{allInBrandsNote}</p>
-          <p className="mt-2 text-xs text-ink/40">
+          <p className="mt-5 max-w-[64ch] text-xs leading-relaxed text-ink/65">{allInBrandsNote}</p>
+          <p className="mt-2 text-xs text-ink/70">
             Produced in Malang with the All In team, alongside {profile.creatorName}’s own
             independent work.
           </p>
         </Reveal>
       </div>
+
+      <Lightbox
+        images={preview.images}
+        index={preview.index}
+        onClose={() => preview.setIndex(null)}
+        onIndex={preview.setIndex}
+      />
     </section>
   )
 }

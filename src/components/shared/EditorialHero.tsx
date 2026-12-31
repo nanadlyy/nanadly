@@ -46,7 +46,7 @@ export function EditorialHero({
           />
           <CreativeOrnament
             name="squiggle"
-            className={`absolute bottom-8 left-0 h-8 w-[55%] ${accentTone} opacity-30`}
+            className={`absolute bottom-8 left-0 hidden h-8 w-[55%] lg:block ${accentTone} opacity-30`}
           />
         </>
       ) : null}

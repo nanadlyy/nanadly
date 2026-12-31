@@ -175,7 +175,7 @@ function VideoModal({ project, onClose }: { project: VideoProject | null; onClos
                   {project.views} views
                 </span>
               ) : (
-                <span className="text-ink/45">{project.description ?? ''}</span>
+                <span className="text-ink/65">{project.description ?? ''}</span>
               )}
               <a
                 href={postUrl(project)}

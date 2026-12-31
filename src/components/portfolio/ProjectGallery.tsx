@@ -63,18 +63,18 @@ export function ProjectGallery({ projects }: { projects: VideoProject[] }) {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search by project name"
-              className="w-full border-b-2 border-ink/15 bg-transparent py-2 pr-8 pl-0 text-sm text-ink placeholder:text-ink/40 focus:border-cherry focus:outline-none"
+              className="w-full border-b-2 border-ink/15 bg-transparent py-2 pr-8 pl-0 text-sm text-ink placeholder:text-ink/65 focus:border-cherry focus:outline-none"
             />
             <span
               aria-hidden="true"
-              className="pointer-events-none absolute top-2 right-1 text-ink/35"
+              className="pointer-events-none absolute top-2 right-1 text-ink/65"
             >
               ⌕
             </span>
           </label>
 
           <div className="flex items-center gap-2 text-xs">
-            <span className="text-ink/45">Sort</span>
+            <span className="text-ink/65">Sort</span>
             <div className="flex overflow-hidden border border-ink/15">
               {(
                 [
@@ -88,7 +88,7 @@ export function ProjectGallery({ projects }: { projects: VideoProject[] }) {
                   onClick={() => setSort(id)}
                   aria-pressed={sort === id}
                   className={`px-3 py-1.5 font-semibold tracking-[0.1em] uppercase transition-colors ${
-                    sort === id ? 'bg-ink text-paper' : 'text-ink/60 hover:text-cherry'
+                    sort === id ? 'bg-ink text-paper' : 'text-ink/70 hover:text-cherry'
                   }`}
                 >
                   {label}
@@ -116,7 +116,7 @@ export function ProjectGallery({ projects }: { projects: VideoProject[] }) {
                 }`}
               >
                 {cat.short ?? cat.label}
-                <span className={`ml-1.5 tabular-nums ${isActive ? 'text-white/70' : 'text-ink/35'}`}>
+                <span className={`ml-1.5 tabular-nums ${isActive ? 'text-white/70' : 'text-ink/65'}`}>
                   {count}
                 </span>
               </button>
@@ -126,7 +126,7 @@ export function ProjectGallery({ projects }: { projects: VideoProject[] }) {
       </div>
 
       {activeCategory?.blurb && !query ? (
-        <p className="mb-6 max-w-[48ch] font-editorial text-lg text-ink/60 italic">
+        <p className="mb-6 max-w-[48ch] font-editorial text-lg text-ink/70 italic">
           {activeCategory.blurb}
         </p>
       ) : null}
@@ -136,7 +136,7 @@ export function ProjectGallery({ projects }: { projects: VideoProject[] }) {
       {shown.length === 0 ? (
         <div className="border border-dashed border-ink/20 px-6 py-16 text-center">
           <CreativeOrnament name="asterisk" className="mx-auto h-8 w-8 text-cherry/50" />
-          <p className="mt-4 text-sm text-ink/60">
+          <p className="mt-4 text-sm text-ink/70">
             Nothing matches “{query}”. Try a shorter word, or clear the search.
           </p>
           <button
@@ -170,7 +170,7 @@ export function ProjectGallery({ projects }: { projects: VideoProject[] }) {
             Load {Math.min(remaining, PAGE_SIZE)} more
           </button>
         ) : null}
-        <p className="text-xs text-ink/45 tabular-nums">
+        <p className="text-xs text-ink/65 tabular-nums">
           Showing {shown.length} of {visible.length}
           {visible.length !== projects.length ? ` (${projects.length} in total)` : ''}
         </p>

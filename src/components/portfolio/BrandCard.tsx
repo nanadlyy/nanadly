@@ -1,17 +1,15 @@
 import type { ClientProfile } from '../../data/clientProfiles'
 import { performanceFor } from '../../data/clientPerformance'
-import { CreativeOrnament } from '../shared/CreativeOrnament'
 import { asset } from '../../lib/asset'
 
 /**
- * An editorial take on a social profile — the information a profile
+ * An editorial take on a social profile: the information a profile
  * carries, set in this site's own type, rather than a copy of
  * Instagram's interface.
  *
- * Only what was actually supplied is shown. Where no authorised profile
- * image exists the card falls back to a typographic monogram instead of
- * inventing a logo, and no card ever prints a follower or post count:
- * none were supplied.
+ * Only what was actually supplied is shown. A brand whose screenshot has
+ * not been supplied renders as a compact card, with no empty preview
+ * area and no placeholder message, and never an invented logo or figure.
  */
 export function BrandCard({ profile, onPreview }: { profile: ClientProfile; onPreview?: (p: ClientProfile) => void }) {
   const performance = performanceFor(profile.id)
@@ -49,7 +47,7 @@ export function BrandCard({ profile, onPreview }: { profile: ClientProfile; onPr
           <h3 className="font-display text-base leading-tight font-bold tracking-[-0.02em] text-ink">
             {profile.name}
           </h3>
-          <p className="mt-0.5 truncate text-xs text-ink/50">{profile.handle}</p>
+          <p className="mt-0.5 truncate text-xs text-ink/65">{profile.handle}</p>
           {profile.industry ? (
             <p className="mt-1.5 text-[0.6875rem] tracking-[0.1em] text-cherry uppercase">
               {profile.industry}
@@ -59,24 +57,28 @@ export function BrandCard({ profile, onPreview }: { profile: ClientProfile; onPr
       </div>
 
       {profile.note ? (
-        <p className="px-5 pb-4 text-sm leading-relaxed text-ink/65">{profile.note}</p>
+        <p className="px-5 pb-4 text-sm leading-relaxed text-ink/75">{profile.note}</p>
       ) : null}
 
       {profile.feedImage ? (
         <button
           type="button"
           onClick={() => onPreview?.(profile)}
-          className="relative block overflow-hidden border-y border-ink/10 bg-softpink/40"
+          className="relative block w-full cursor-zoom-in overflow-hidden border-y border-ink/10 bg-softpink/40 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-cherry"
+          aria-label={`Enlarge the ${profile.name} Instagram profile preview`}
         >
           <img
             src={asset(profile.feedImage.src)}
             alt={profile.feedImage.alt}
             loading="lazy"
             decoding="async"
-            className="h-44 w-full object-cover object-top transition-transform duration-700 ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.03]"
+            /* Every supplied screenshot is a tall phone capture (roughly 0.53
+   wide to tall), so one 4:5 window crops them all the same way:
+   profile header plus the first row of real post thumbnails. */
+            className="aspect-[4/5] w-full object-cover object-top transition-transform duration-700 ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.03]"
           />
-          <span className="absolute right-2 bottom-2 bg-ink/80 px-2 py-1 text-[0.625rem] font-bold tracking-[0.14em] text-white uppercase">
-            View feed
+          <span className="absolute right-2 bottom-2 bg-ink/85 px-2.5 py-1 text-[0.625rem] font-bold tracking-[0.14em] text-white uppercase opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100">
+            Enlarge
           </span>
         </button>
       ) : profile.posts && profile.posts.length > 0 ? (
@@ -93,22 +95,12 @@ export function BrandCard({ profile, onPreview }: { profile: ClientProfile; onPr
             </li>
           ))}
         </ul>
-      ) : (
-        <div className="relative flex-1 border-y border-dashed border-ink/15 px-5 py-7">
-          <CreativeOrnament
-            name="asterisk"
-            className="absolute top-4 right-4 h-4 w-4 text-bubblegum/70"
-          />
-          <p className="max-w-[26ch] text-xs leading-relaxed text-ink/45">
-            No authorised profile preview has been supplied for this brand yet.
-          </p>
-        </div>
-      )}
+      ) : null}
 
       {headline ? (
         <p className="px-5 pt-4 font-display text-lg font-extrabold tracking-[-0.03em] text-cherry tabular-nums">
           {headline.display}
-          <span className="ml-2 font-body text-[0.6875rem] font-semibold tracking-[0.08em] text-ink/50 uppercase">
+          <span className="ml-2 font-body text-[0.6875rem] font-semibold tracking-[0.08em] text-ink/65 uppercase">
             {headline.label}
           </span>
         </p>

@@ -155,7 +155,7 @@ export const creatorCategories: CreatorCategory[] = [
 export const contentPillars: { title: string; note: string; primary?: boolean }[] = [
   {
     title: 'Places To Go & Local Discovery',
-    note: 'The core niche — finding the spot before everyone else does.',
+    note: 'My core niche. Finding the spot before everyone else does.',
     primary: true,
   },
   { title: 'Cafe & Coffee Shop Culture', note: 'The room, the order, the reason to stay.' },
@@ -191,7 +191,7 @@ export const coverageCities: CoverageCity[] = [
     id: 'madiun',
     name: 'Madiun',
     status: 'home',
-    note: 'Home base — where most of the discovery content starts.',
+    note: 'Home base, where most of my discovery content starts.',
     x: 45.4,
     y: 47.2,
     align: 'right',
@@ -418,11 +418,11 @@ const lifestyleBeautyProjects: VideoProject[] = [
     images: [
       {
         src: '/assets/thumbnails/eterniskin-photo.webp',
-        alt: 'Eterniskin photo post by Nanadly — first slide',
+        alt: 'Eterniskin photo post by Nanadly, first slide',
       },
       {
         src: '/assets/thumbnails/eterniskin-photo-2.webp',
-        alt: 'Eterniskin photo post by Nanadly — second slide',
+        alt: 'Eterniskin photo post by Nanadly, second slide',
       },
     ],
   },

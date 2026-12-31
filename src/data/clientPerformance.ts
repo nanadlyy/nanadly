@@ -199,7 +199,7 @@ export const performanceIntro =
   'Social media and campaign results from client projects, shown exactly as reported.'
 
 export const performanceDisclaimer =
-  'Figures are project outcomes delivered together with client teams and collaborators, shown as professional project results rather than individual attribution.'
+  'These are project outcomes I delivered working alongside client teams and collaborators.'
 
 export function performanceFor(profileId: string): ClientPerformance | undefined {
   return clientPerformance.find((c) => c.profileId === profileId)

@@ -62,7 +62,7 @@ function Hero() {
       />
       <CreativeOrnament
         name="asterisk"
-        className="absolute top-[18%] left-[3%] hidden h-10 w-10 text-cherry/35 sm:block"
+        className="absolute top-[9%] left-[2%] hidden h-10 w-10 text-cherry/35 xl:block"
         float
       />
 
@@ -70,7 +70,7 @@ function Hero() {
         {/* --- Type --- */}
         <div className="relative">
           <Reveal>
-            <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.6875rem] font-bold tracking-[0.2em] text-ink/55 uppercase">
+            <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.6875rem] font-bold tracking-[0.2em] text-ink/70 uppercase">
               <span className="text-cherry">{profile.fullName}</span>
               <CreativeOrnament name="asterisk" className="h-2.5 w-2.5 text-bubblegum" />
               <span>{profile.creatorName}</span>
@@ -105,7 +105,7 @@ function Hero() {
           </Reveal>
 
           <Reveal delay={0.34}>
-            <p className="mt-8 text-[0.6875rem] font-bold tracking-[0.2em] text-ink/40 uppercase">
+            <p className="mt-8 text-[0.6875rem] font-bold tracking-[0.2em] text-ink/65 uppercase">
               {profile.shortLocation}
             </p>
           </Reveal>
@@ -143,7 +143,7 @@ function Hero() {
             rotate={18}
           />
 
-          <p className="mt-4 max-w-[30ch] font-editorial text-sm text-ink/55 italic">
+          <p className="mt-4 max-w-[30ch] font-editorial text-sm text-ink/70 italic">
             {profile.differentiator}
           </p>
         </div>
@@ -181,7 +181,7 @@ function PortfolioEntrances() {
                 className="absolute top-8 right-8 h-10 w-10 text-cherry opacity-60 transition-transform duration-700 group-hover:rotate-45"
               />
               <div>
-                <p className="eyebrow text-cherry">01 — Creator</p>
+                <p className="eyebrow text-cherry">01 / Creator</p>
                 <p className="mt-6 font-display text-[clamp(2rem,5vw,3.25rem)] leading-[0.95] font-extrabold tracking-[-0.055em]">
                   NANADLY
                 </p>
@@ -190,7 +190,7 @@ function PortfolioEntrances() {
                   Lifestyle, local discoveries, and brand storytelling.
                 </p>
               </div>
-              <div className="mt-12 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.6875rem] font-bold tracking-[0.16em] text-ink/55 uppercase">
+              <div className="mt-12 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.6875rem] font-bold tracking-[0.16em] text-ink/70 uppercase">
                 <span>Places To Go</span>
                 <span aria-hidden="true">·</span>
                 <span>Cafe</span>
@@ -223,7 +223,7 @@ function PortfolioEntrances() {
               />
               <div>
                 <p className="eyebrow text-cherry transition-colors duration-500 group-hover:text-paper">
-                  02 — Director
+                  02 / Director
                 </p>
                 <p className="mt-6 font-display text-[clamp(1.5rem,3.6vw,2.4rem)] leading-[0.98] font-extrabold tracking-[-0.05em]">
                   NADIYA DARMA
@@ -237,7 +237,7 @@ function PortfolioEntrances() {
                   Creative concepts, campaigns, strategy, and execution.
                 </p>
               </div>
-              <div className="mt-12 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.6875rem] font-bold tracking-[0.16em] text-ink/55 uppercase transition-colors duration-500 group-hover:text-paper/70">
+              <div className="mt-12 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.6875rem] font-bold tracking-[0.16em] text-ink/70 uppercase transition-colors duration-500 group-hover:text-paper/70">
                 <span>Strategy</span>
                 <span aria-hidden="true">·</span>
                 <span>Campaigns</span>

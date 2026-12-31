@@ -69,7 +69,7 @@ export function VideoMarquee({ speedSeconds = 60 }: { speedSeconds?: number }) {
               >
                 <img
                   src={asset(p.posterSrc)}
-                  alt={`${p.title} — open the video on this site`}
+                  alt={`${p.title}. Open the video on this site.`}
                   loading="lazy"
                   decoding="async"
                   className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-105"

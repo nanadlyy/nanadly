@@ -168,7 +168,7 @@ export function CoverageMap() {
                 style={{ left: `${city.x}%`, top: `${city.y}%` }}
               >
                 <span className="sr-only">
-                  {city.name} — {city.note}
+                  {city.name}. {city.note}
                 </span>
 
                 {isHome ? (
@@ -209,7 +209,7 @@ export function CoverageMap() {
                   aria-hidden="true"
                   className={`absolute top-1/2 -translate-y-1/2 text-[0.625rem] font-bold tracking-[0.1em] whitespace-nowrap uppercase transition-colors duration-300 sm:text-xs ${
                     city.align === 'left' ? 'right-full mr-1' : 'left-full ml-1'
-                  } ${isSelected ? 'text-cherry' : 'text-ink/60'}`}
+                  } ${isSelected ? 'text-cherry' : 'text-ink/70'}`}
                 >
                   {city.name}
                 </span>
@@ -232,12 +232,12 @@ export function CoverageMap() {
             {selected.status === 'home' ? 'Home base' : 'Within reach'}
           </p>
           <p className="mt-2 font-display text-2xl font-bold tracking-tight">{selected.name}</p>
-          <p className="mt-1 max-w-[38ch] text-sm text-ink/60">{selected.note}</p>
+          <p className="mt-1 max-w-[38ch] text-sm text-ink/70">{selected.note}</p>
         </div>
 
         {cityWorks.length > 0 ? (
           <div className="sm:text-right">
-            <p className="eyebrow mb-2.5 text-ink/45">
+            <p className="eyebrow mb-2.5 text-ink/65">
               {cityWorks.length} tagged {cityWorks.length === 1 ? 'work' : 'works'}
             </p>
             <div className="flex gap-2 sm:justify-end">
@@ -268,7 +268,7 @@ export function CoverageMap() {
         ) : null}
       </div>
 
-      <p className="mt-4 text-xs leading-relaxed text-ink/45">
+      <p className="mt-4 text-xs leading-relaxed text-ink/65">
         Dashed lines are a decorative journal flourish, not travel routes. {coverageNote}
       </p>
     </div>

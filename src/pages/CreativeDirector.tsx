@@ -69,7 +69,7 @@ function Hero() {
     <section className="paper-grain relative overflow-hidden bg-paper">
       <CreativeOrnament
         name="cutout"
-        className="absolute -top-16 right-[-6%] h-72 w-72 text-softpink"
+        className="absolute -top-16 right-[-6%] hidden h-72 w-72 text-softpink lg:block"
         rotate={-8}
       />
       <div className="shell relative pt-[clamp(7.5rem,15vw,11rem)] pb-[clamp(3rem,7vw,5rem)]">
@@ -138,7 +138,7 @@ function Expertise() {
                     {group.title}
                   </h3>
                 </div>
-                <p className="mt-3 font-editorial text-base italic text-ink/55">{group.caption}</p>
+                <p className="mt-3 font-editorial text-base italic text-ink/70">{group.caption}</p>
 
                 <ul className="mt-6">
                   {group.items.map((item) => (
@@ -172,7 +172,7 @@ function Highlights() {
     <section aria-labelledby="pro-highlights" className="paper-grain relative bg-cherry text-paper">
       <CreativeOrnament
         name="sparkle"
-        className="absolute top-12 left-[6%] hidden h-12 w-12 text-bubblegum sm:block"
+        className="absolute top-12 left-[3%] hidden h-12 w-12 text-bubblegum xl:block"
         float
       />
       <div className="shell relative py-[clamp(3.5rem,8vw,6rem)]">
@@ -214,7 +214,7 @@ function Process() {
               <h3 className="mt-4 text-[clamp(1.5rem,2.8vw,2.125rem)] leading-tight">
                 {step.step}
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-ink/60">{step.caption}</p>
+              <p className="mt-3 text-sm leading-relaxed text-ink/70">{step.caption}</p>
               {i < creativeProcess.length - 1 ? (
                 <CreativeOrnament
                   name="arrow"
@@ -246,7 +246,7 @@ function SelectedClients() {
       src: c.feedImage!.src,
       alt: c.feedImage!.alt,
       title: c.name,
-      caption: `${c.handle} — feed shown as context, not as a claim of sole account management.`,
+      caption: `${c.handle} on Instagram`,
     }))
   const [index, setIndex] = useState<number | null>(null)
 
@@ -319,7 +319,7 @@ function Performance() {
         </ul>
 
         <Reveal delay={0.1}>
-          <p className="mt-10 max-w-[68ch] text-xs leading-relaxed text-ink/50">
+          <p className="mt-10 max-w-[68ch] text-xs leading-relaxed text-ink/65">
             {performanceDisclaimer}
           </p>
         </Reveal>
@@ -337,20 +337,20 @@ function CrossLinks() {
     {
       to: '/content-creator',
       role: 'As Content Creator',
-      title: 'Her own TikTok portfolio',
-      note: 'Content she concepts, shoots and presents under her own name.',
+      title: 'My own TikTok portfolio',
+      note: 'Content I concept, shoot and present under my own name.',
     },
     {
       to: '/additional-experience/content-producer',
       role: 'As Content Producer & Talent',
       title: 'All In Media production work',
-      note: 'Content produced with a team and published on client channels.',
+      note: 'Content I produced with a team and published on client channels.',
     },
     {
       to: '/additional-experience/graphic-design',
       role: 'As Graphic Designer',
       title: 'ATAMA client artwork',
-      note: 'Social media design delivered for agency clients.',
+      note: 'Social media design I delivered for agency clients.',
     },
   ]
 
@@ -363,7 +363,7 @@ function CrossLinks() {
         >
           The same person, in different roles
         </h2>
-        <p className="mt-3 max-w-[56ch] text-sm leading-relaxed text-ink/60">
+        <p className="mt-3 max-w-[56ch] text-sm leading-relaxed text-ink/70">
           Each body of work carries a different responsibility. They are kept apart on purpose.
         </p>
 
@@ -381,7 +381,7 @@ function CrossLinks() {
                   <p className="mt-3 font-display text-lg leading-tight font-bold tracking-[-0.02em]">
                     {link.title}
                   </p>
-                  <p className="mt-2 text-sm leading-relaxed text-ink/60">{link.note}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-ink/70">{link.note}</p>
                 </div>
                 <span className="mt-6 inline-flex items-center gap-2 text-[0.75rem] font-bold tracking-[0.16em] text-cherry uppercase">
                   View
@@ -423,7 +423,7 @@ function Work() {
         </div>
 
         <Reveal delay={0.1}>
-          <p className="mt-8 max-w-[62ch] text-xs leading-relaxed text-ink/50">
+          <p className="mt-8 max-w-[62ch] text-xs leading-relaxed text-ink/65">
             {resultsDisclaimer}
           </p>
         </Reveal>

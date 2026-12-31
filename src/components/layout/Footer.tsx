@@ -41,8 +41,8 @@ export function Footer() {
                 { to: '/about', label: 'About' },
                 { to: '/content-creator', label: 'Content Creator' },
                 { to: '/creative-director', label: 'Creative Director' },
-                { to: '/additional-experience/graphic-design', label: 'Graphic Design — ATAMA' },
-                { to: '/additional-experience/content-producer', label: 'Content Producer — All In' },
+                { to: '/additional-experience/graphic-design', label: 'Graphic Design at ATAMA' },
+                { to: '/additional-experience/content-producer', label: 'Content Producer at All In' },
                 { to: '/contact', label: 'Contact' },
               ].map((l) => (
                 <li key={l.to}>

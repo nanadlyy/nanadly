@@ -52,13 +52,13 @@ export default function GraphicDesign() {
       ))}
 
       <section className="pb-section">
-        <div className="shell relative">
-          <CreativeOrnament
-            name="underline"
-            className="absolute -bottom-4 left-gutter hidden h-6 w-48 text-bubblegum sm:block"
-          />
-          <p className="font-editorial text-[clamp(2rem,6vw,4rem)] leading-none text-cherry italic">
+        <div className="shell">
+          <p className="relative inline-block font-editorial text-[clamp(2rem,6vw,4rem)] leading-none text-cherry italic">
             {graphicDesignClosing}
+            <CreativeOrnament
+              name="underline"
+              className="absolute top-full right-0 left-0 mt-2 hidden h-5 w-full text-bubblegum sm:block"
+            />
           </p>
         </div>
       </section>
@@ -86,7 +86,7 @@ function ClientSet({ project, index }: { project: DesignProject; index: number }
           {
             src: project.feed.src,
             alt: project.feed.alt,
-            title: `${project.client} — feed context`,
+            title: `${project.client}, feed context`,
             caption: feedDisclaimer,
           },
         ]
@@ -112,7 +112,7 @@ function ClientSet({ project, index }: { project: DesignProject; index: number }
             >
               {project.client}
             </h2>
-            <p className="mt-3 text-[0.6875rem] font-bold tracking-[0.18em] text-ink/50 uppercase">
+            <p className="mt-3 text-[0.6875rem] font-bold tracking-[0.18em] text-ink/65 uppercase">
               {project.industry}
             </p>
           </div>
@@ -120,7 +120,7 @@ function ClientSet({ project, index }: { project: DesignProject; index: number }
           <div className="lg:pb-2">
             <p className="max-w-[52ch] leading-relaxed text-ink/70">{project.description}</p>
             <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
-              <p className="text-xs text-ink/45">{project.palette}</p>
+              <p className="text-xs text-ink/65">{project.palette}</p>
               <a
                 href={project.instagram}
                 target="_blank"
@@ -163,7 +163,7 @@ function ClientSet({ project, index }: { project: DesignProject; index: number }
                     {art.title}
                   </span>
                   {art.caption ? (
-                    <span className="mt-0.5 block text-xs text-ink/50">{art.caption}</span>
+                    <span className="mt-0.5 block text-xs text-ink/65">{art.caption}</span>
                   ) : null}
                 </figcaption>
               </figure>
@@ -193,7 +193,7 @@ function ClientSet({ project, index }: { project: DesignProject; index: number }
               </button>
               <div className="self-center">
                 <p className="eyebrow text-cherry">Feed context</p>
-                <p className="mt-3 max-w-[56ch] text-sm leading-relaxed text-ink/60">
+                <p className="mt-3 max-w-[56ch] text-sm leading-relaxed text-ink/70">
                   {feedDisclaimer}
                 </p>
               </div>

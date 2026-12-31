@@ -40,8 +40,8 @@ export default function Contact() {
             </h1>
             <Reveal delay={0.24}>
               <p className="mt-7 max-w-[44ch] text-lede text-ink/70">
-                Tell her what you’re building and which part you need — content, direction,
-                production or design. She replies fastest on WhatsApp.
+                Tell me what you’re building and which part you need: content, direction,
+                production or design. WhatsApp reaches me fastest.
               </p>
             </Reveal>
           </div>
@@ -80,7 +80,7 @@ export default function Contact() {
                   {profile.whatsappDisplay}
                 </a>
               ) : null}
-              <p className="mt-3 text-sm text-ink/55">{profile.location}</p>
+              <p className="mt-3 text-sm text-ink/70">{profile.location}</p>
             </div>
             <CreativeStamp className="absolute -top-16 right-0 hidden h-20 w-20 text-cherry lg:block" />
           </Reveal>
@@ -101,7 +101,7 @@ function Tracks() {
           Ways to get in touch
         </h2>
         <p className="mb-10 max-w-[52ch] font-editorial text-[clamp(1.25rem,2.6vw,1.75rem)] leading-snug text-ink/70 italic">
-          Pick the one that matches your project — each opens a message with the right questions
+          Pick the one that matches your project. Each opens a message with the right questions
           already in it.
         </p>
 
@@ -134,8 +134,8 @@ function Tracks() {
                   </ActionLink>
                 </div>
 
-                <p className="mt-4 text-xs text-ink/45">
-                  Opens with a short message already written — edit it before you send.
+                <p className="mt-4 text-xs text-ink/65">
+                  Opens with a short message already written, so edit it before you send.
                 </p>
 
                 {i === 0 ? (

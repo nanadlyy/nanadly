@@ -71,8 +71,8 @@ export const producerTitle = 'Content Producer & Talent at All In Media'
 export const producerHeadline = 'Behind the scenes. In front of the camera.'
 
 export const producerIntro = [
-  'At Media Malang / All In, Nadiya worked as a Content Producer and on-camera Talent for content published by @allinkuliner.id.',
-  'She took part in producing promotional and review content for local businesses, particularly across Malang’s F&B, cafe, restaurant and lifestyle scene.',
+  'At All In Media in Malang I worked as a Content Producer and on-camera Talent for content published by @allinkuliner.id.',
+  'I took part in producing promotional and review content for local businesses, mostly across Malang’s F&B, cafe, restaurant and lifestyle scene.',
 ]
 
 export interface ResponsibilityGroup {
@@ -111,7 +111,7 @@ export const producerResponsibilities: ResponsibilityGroup[] = [
 ]
 
 export const producerDisclaimer =
-  'Content was produced with the All In team. Shown as collaborative production experience, not as work completed single-handedly.'
+  'All of this was produced with the All In team, and I am crediting it as the collaborative work it was.'
 
 /**
  * Reels reuse the site's own card and modal, so they get the same lazy

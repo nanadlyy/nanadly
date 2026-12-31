@@ -110,16 +110,16 @@ export function VideoCard({
       <button
         type="button"
         onClick={() => open(project)}
-        aria-label={`Play ${project.title}${project.views ? `, ${project.views} views` : ''} — opens a player on this site`}
+        aria-label={`Play ${project.title}${project.views ? `, ${project.views} views` : ''}. Opens a player on this site.`}
         className={`relative block h-full w-full overflow-hidden bg-ink/[0.06] text-left transition-[transform,box-shadow] duration-500 ease-[cubic-bezier(.22,1,.36,1)] group-hover:-translate-y-1 group-hover:shadow-[0_22px_44px_-26px_rgba(35,31,32,.6)] ${aspectClass ?? ''}`}
         style={aspectClass ? undefined : { aspectRatio: project.aspectRatio ?? '9 / 16' }}
       >
         {poster ? (
           <img
             src={asset(poster)}
-            alt={`${project.title}${label ? ` — ${label}` : ''} — cover of the ${
+            alt={`${project.title}${label ? `, ${label}` : ''}. Cover of the ${
               project.attribution ? `${project.attribution} post` : 'post by Nanadly'
-            }`}
+            }.`}
             loading={eager ? 'eager' : 'lazy'}
             decoding="async"
             onError={() => setImgFailed(true)}

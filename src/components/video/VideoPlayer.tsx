@@ -125,7 +125,7 @@ function TikTokEmbed({ project }: { project: VideoProject }) {
     return (
       <EmbedFallback
         project={project}
-        reason="TikTok’s embedded player could not load here — it may be restricted for this post, region or browser."
+        reason="TikTok’s player could not load here. It may be restricted for this post, region or browser."
       />
     )
   }
@@ -147,7 +147,7 @@ function TikTokEmbed({ project }: { project: VideoProject }) {
       <iframe
         key={id}
         src={`https://www.tiktok.com/player/v1/${id}?music_info=1&description=1&autoplay=1`}
-        title={`${project.title} — video`}
+        title={`${project.title}, video`}
         onLoad={() => setState('ready')}
         className="relative h-full w-full border-0"
         allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
@@ -181,7 +181,7 @@ function InstagramEmbed({ project }: { project: VideoProject }) {
     return (
       <EmbedFallback
         project={project}
-        reason="Instagram’s embedded player could not load here — it may be restricted for this post, region or browser."
+        reason="Instagram’s player could not load here. It may be restricted for this post, region or browser."
       />
     )
   }
@@ -203,7 +203,7 @@ function InstagramEmbed({ project }: { project: VideoProject }) {
       <iframe
         key={code}
         src={`https://www.instagram.com/reel/${code}/embed/`}
-        title={`${project.title} — Instagram reel`}
+        title={`${project.title}, Instagram reel`}
         onLoad={() => setState('ready')}
         className="relative h-full w-full border-0 bg-white"
         allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
@@ -229,7 +229,7 @@ function ImageGallery({ project }: { project: VideoProject }) {
         project={project}
         /* Owner note: add stills to `images` in creatorProjects.ts and they
            display here instead of this message. */
-        reason="A photo post rather than a video — the stills live on the original post."
+        reason="This is a photo post, so the stills live on the original post."
         kind="photo"
       />
     )

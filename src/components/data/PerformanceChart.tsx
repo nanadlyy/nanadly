@@ -38,7 +38,7 @@ export function PerformanceChart({ client }: { client: ClientPerformance }) {
         <h3 className="pr-8 font-display text-[1.375rem] leading-tight font-extrabold tracking-[-0.03em] text-ink">
           {client.brand}
         </h3>
-        <p className="mt-1 text-xs tracking-[0.12em] text-ink/50 uppercase">{client.industry}</p>
+        <p className="mt-1 text-xs tracking-[0.12em] text-ink/65 uppercase">{client.industry}</p>
       </header>
 
       <div className="mt-6 flex flex-1 flex-col gap-7">
@@ -54,13 +54,13 @@ function Metric({ metric, inView }: { metric: ClientMetric; inView: boolean }) {
   if (metric.kind === 'total') {
     return (
       <div>
-        <p className="text-xs font-semibold tracking-[0.1em] text-ink/55 uppercase">
+        <p className="text-xs font-semibold tracking-[0.1em] text-ink/70 uppercase">
           {metric.label}
         </p>
         <p className="mt-2 font-display text-[clamp(1.75rem,4vw,2.5rem)] leading-none font-extrabold tracking-[-0.045em] text-cherry tabular-nums">
           {metric.display}
         </p>
-        {metric.period ? <p className="mt-1.5 text-xs text-ink/45">{metric.period}</p> : null}
+        {metric.period ? <p className="mt-1.5 text-xs text-ink/65">{metric.period}</p> : null}
       </div>
     )
   }
@@ -73,7 +73,7 @@ function Metric({ metric, inView }: { metric: ClientMetric; inView: boolean }) {
     return (
       <div>
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <p className="text-xs font-semibold tracking-[0.1em] text-ink/55 uppercase">
+          <p className="text-xs font-semibold tracking-[0.1em] text-ink/70 uppercase">
             {metric.label}
           </p>
           <p className="font-display text-lg font-extrabold text-cherry tabular-nums">
@@ -97,7 +97,7 @@ function Metric({ metric, inView }: { metric: ClientMetric; inView: boolean }) {
             delay={0.12}
           />
         </div>
-        {metric.period ? <p className="mt-2 text-xs text-ink/45">{metric.period}</p> : null}
+        {metric.period ? <p className="mt-2 text-xs text-ink/65">{metric.period}</p> : null}
       </div>
     )
   }
@@ -106,7 +106,7 @@ function Metric({ metric, inView }: { metric: ClientMetric; inView: boolean }) {
   return (
     <div>
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <p className="text-xs font-semibold tracking-[0.1em] text-ink/55 uppercase">
+        <p className="text-xs font-semibold tracking-[0.1em] text-ink/70 uppercase">
           {metric.label}
         </p>
         {metric.growth ? (
@@ -132,7 +132,7 @@ function Metric({ metric, inView }: { metric: ClientMetric; inView: boolean }) {
           delay={0.12}
         />
       </div>
-      {metric.period ? <p className="mt-2 text-xs text-ink/45">{metric.period}</p> : null}
+      {metric.period ? <p className="mt-2 text-xs text-ink/65">{metric.period}</p> : null}
     </div>
   )
 }
@@ -160,7 +160,7 @@ function Bar({
 
   return (
     <div className="group/bar flex items-center gap-3" title={`${label}: ${value}`}>
-      <span className="w-[3.75rem] shrink-0 text-[0.6875rem] font-semibold tracking-[0.08em] text-ink/45 uppercase">
+      <span className="w-[3.75rem] shrink-0 text-[0.6875rem] font-semibold tracking-[0.08em] text-ink/65 uppercase">
         {label}
       </span>
       <span className="relative h-7 flex-1 overflow-hidden bg-softpink">

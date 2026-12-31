@@ -92,7 +92,7 @@ export function Navbar() {
           <Link
             to="/"
             className="group relative flex items-baseline gap-2"
-            aria-label="Nanadly — home"
+            aria-label="Nanadly, home"
           >
             <span className="font-display text-xl font-extrabold tracking-[-0.06em] text-ink transition-colors duration-300 group-hover:text-cherry sm:text-2xl">
               NANADLY
@@ -271,7 +271,7 @@ function DesktopDropdown({
                   <span className="block font-display text-sm font-bold tracking-tight text-ink">
                     {child.label}
                   </span>
-                  <span className="mt-0.5 block text-xs text-ink/55">{child.note}</span>
+                  <span className="mt-0.5 block text-xs text-ink/70">{child.note}</span>
                 </NavLink>
               </li>
             ))}

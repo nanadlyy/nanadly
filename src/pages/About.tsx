@@ -72,7 +72,7 @@ function Biography() {
               className="h-10 w-16 shrink-0 text-cherry"
               rotate={18}
             />
-            <p className="max-w-[28ch] font-editorial text-sm leading-relaxed text-ink/60 italic">
+            <p className="max-w-[28ch] font-editorial text-sm leading-relaxed text-ink/70 italic">
               {profile.differentiator}
             </p>
           </div>
@@ -80,7 +80,7 @@ function Biography() {
 
         <div>
           <Reveal>
-            <p className="eyebrow text-cherry">In her words</p>
+            <p className="eyebrow text-cherry">In my words</p>
           </Reveal>
 
           {profile.intro.map((para, i) => (
@@ -99,7 +99,7 @@ function Biography() {
 
           <Reveal delay={0.25}>
             <div className="mt-12 border-t border-ink/15 pt-8">
-              <p className="eyebrow text-cherry">Find her</p>
+              <p className="eyebrow text-cherry">Find me</p>
               <div className="mt-5 flex flex-wrap gap-3">
                 <ActionLink href={profile.links.tiktok.href} external variant="outline">
                   TikTok {profile.links.tiktok.handle}
@@ -123,7 +123,7 @@ function Disciplines() {
     {
       title: 'Content Creator',
       kicker: 'As Nanadly',
-      body: 'Short-form video for TikTok and Instagram — places to go, cafes, food, events, fashion and beauty, concepted and presented end to end.',
+      body: 'Short-form video for TikTok and Instagram covering places to go, cafes, food, events, fashion and beauty, concepted and presented end to end.',
       to: '/content-creator',
       linkLabel: 'View the video portfolio',
       feature: true,
@@ -131,7 +131,7 @@ function Disciplines() {
     {
       title: 'Creative Director',
       kicker: 'As Nadiya Darma Rinanda',
-      body: 'Turning brand objectives into social media strategy, creative concepts and campaigns, and leading the team that executes them.',
+      body: 'I turn brand objectives into social media strategy, creative concepts and campaigns, then lead the team that executes them.',
       to: '/creative-director',
       linkLabel: 'View the case studies',
       feature: true,
@@ -139,14 +139,14 @@ function Disciplines() {
     {
       title: 'Graphic Designer',
       kicker: 'At ATAMA',
-      body: 'Social media design, visual communication and campaign assets built inside each client’s own brand language.',
+      body: 'Social media design, visual communication and campaign assets, built inside each client’s own brand language.',
       to: '/additional-experience/graphic-design',
       linkLabel: 'View the artwork',
     },
     {
       title: 'Content Producer & Talent',
       kicker: 'At All In Media',
-      body: 'Producing and presenting promotional and review content for local businesses, as part of the All In team in Malang.',
+      body: 'Producing and presenting promotional and review content for local businesses, with the All In team in Malang.',
       to: '/additional-experience/content-producer',
       linkLabel: 'View the production work',
     },
@@ -186,7 +186,7 @@ function Disciplines() {
                   <span className="font-display text-xs font-bold text-cherry tabular-nums">
                     {String(i + 1).padStart(2, '0')}
                   </span>
-                  <p className="mt-4 text-[0.625rem] font-bold tracking-[0.18em] text-ink/45 uppercase">
+                  <p className="mt-4 text-[0.625rem] font-bold tracking-[0.18em] text-ink/65 uppercase">
                     {block.kicker}
                   </p>
                   <h3 className="mt-1.5 text-[clamp(1.375rem,2.4vw,1.875rem)] leading-tight">

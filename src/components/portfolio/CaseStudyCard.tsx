@@ -19,7 +19,7 @@ export function CaseStudyCard({ study, index }: { study: CaseStudy; index: numbe
           <h3 className="text-[clamp(1.75rem,4.5vw,3.25rem)] leading-[0.95] transition-colors duration-500 group-hover:text-cherry">
             {study.brand}
           </h3>
-          <p className="mt-2 text-sm text-ink/55">{study.discipline}</p>
+          <p className="mt-2 text-sm text-ink/70">{study.discipline}</p>
         </div>
 
         <div className="flex items-end gap-6 md:justify-end">
@@ -28,14 +28,14 @@ export function CaseStudyCard({ study, index }: { study: CaseStudy; index: numbe
               <span className="block font-display text-[clamp(1.75rem,4vw,3rem)] leading-none font-extrabold tracking-[-0.05em] text-cherry tabular-nums">
                 {headline.value}
               </span>
-              <span className="mt-1.5 block text-[0.6875rem] font-bold tracking-[0.16em] text-ink/60 uppercase">
+              <span className="mt-1.5 block text-[0.6875rem] font-bold tracking-[0.16em] text-ink/70 uppercase">
                 {headline.label}
               </span>
             </div>
           ) : null}
           <span
             aria-hidden="true"
-            className="hidden text-2xl text-ink/30 transition-all duration-500 group-hover:translate-x-1 group-hover:text-cherry md:block"
+            className="hidden text-2xl text-ink/65 transition-all duration-500 group-hover:translate-x-1 group-hover:text-cherry md:block"
           >
             →
           </span>

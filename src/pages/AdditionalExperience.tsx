@@ -30,7 +30,7 @@ export default function AdditionalExperience() {
       org: 'All In Media',
       tally: `${allInKulinerAll.length} selected reels`,
       cover: allInKulinerAll[0]?.posterSrc,
-      coverAlt: `${allInKulinerAll[0]?.title} — Instagram reel cover`,
+      coverAlt: `${allInKulinerAll[0]?.title}, Instagram reel cover`,
     },
   ]
 
@@ -38,14 +38,14 @@ export default function AdditionalExperience() {
     <>
       <Seo
         title="Additional Experience — Nadiya Darma Rinanda"
-        description="Graphic Designer at ATAMA and Content Producer & Talent at All In Media — professional experience alongside Nadiya's content creation and creative direction work."
+        description="Graphic Designer at ATAMA and Content Producer and Talent at All In Media, the professional experience alongside Nadiya's content creation and creative direction work."
         path="/additional-experience"
       />
 
       <EditorialHero
         eyebrow="Additional experience"
-        headline={['Two more', 'ways she has', 'worked.']}
-        lede="Alongside content creation and creative direction, Nadiya has worked as a graphic designer and as a content producer and on-camera talent."
+        headline={['Two more', 'ways I have', 'worked.']}
+        lede="Alongside content creation and creative direction, I have worked as a graphic designer and as a content producer and on-camera talent."
         surface="paper"
         meta={[
           { label: 'Design', value: 'ATAMA' },
@@ -82,7 +82,7 @@ export default function AdditionalExperience() {
                   <span className="flex flex-1 flex-col justify-between p-8 sm:p-10">
                     <span className="block">
                       <span className="eyebrow block text-cherry">
-                        0{i + 1} — {card.role}
+                        0{i + 1} / {card.role}
                       </span>
                       <span className="mt-5 block font-display text-[clamp(1.5rem,3.4vw,2.25rem)] leading-[1.02] font-extrabold tracking-[-0.045em]">
                         {card.org}
@@ -91,7 +91,7 @@ export default function AdditionalExperience() {
                     </span>
 
                     <span className="mt-8 flex flex-wrap items-center justify-between gap-4">
-                      <span className="text-[0.6875rem] font-bold tracking-[0.16em] text-ink/45 uppercase">
+                      <span className="text-[0.6875rem] font-bold tracking-[0.16em] text-ink/65 uppercase">
                         {card.tally}
                       </span>
                       <span className="inline-flex items-center gap-2 text-[0.8125rem] font-bold tracking-[0.16em] text-cherry uppercase">

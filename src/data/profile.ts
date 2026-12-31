@@ -53,14 +53,14 @@ export const profile = {
   heroHeadline: ['From Strategy', 'to Screen.'],
 
   heroDescription:
-    'A creative professional working across content creation, creative direction, social media strategy, and visual storytelling.',
+    'I work across content creation, creative direction, social media strategy and visual storytelling.',
 
   intro: [
     'I’m Nadiya Darma Rinanda, also known as Nanadly. A creative professional working across content creation, creative direction, social media strategy, and visual storytelling.',
     'My experience spans both the strategic and executional sides of the creative industry, from developing campaign concepts and directing social media projects to producing content, presenting on camera, and designing visual assets.',
   ],
 
-  /** Disciplines she works across. */
+  /** The disciplines the work spans. */
   disciplines: [
     'Creative Direction',
     'Content Creation',
@@ -104,7 +104,7 @@ export const profile = {
   },
 
   portraitAlt:
-    'Nadiya Darma Rinanda — Creative Strategist and Storyteller, photographed indoors',
+    'Nadiya Darma Rinanda, Creative Strategist and Storyteller, photographed indoors',
 } as const
 
 export type Profile = typeof profile

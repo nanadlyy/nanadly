@@ -60,7 +60,7 @@ export function ActionLink({
   if (disabled) {
     return (
       <span
-        className={`${baseButton} cursor-not-allowed border border-ink/15 text-ink/35 ${className ?? ''}`}
+        className={`${baseButton} cursor-not-allowed border border-ink/15 text-ink/65 ${className ?? ''}`}
         aria-disabled="true"
       >
         {inner}
@@ -313,7 +313,7 @@ export function IndexRow({
         ) : null}
       </h3>
       {note ? (
-        <p className="col-start-2 max-w-[42ch] text-sm text-ink/60 sm:col-start-3 sm:text-right">
+        <p className="col-start-2 max-w-[42ch] text-sm text-ink/70 sm:col-start-3 sm:text-right">
           {note}
         </p>
       ) : null}

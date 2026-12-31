@@ -29,7 +29,7 @@ export const contactTracks: ContactTrack[] = [
     kicker: 'For brands & venues',
     title: 'Content Creation Collaboration',
     blurb:
-      'Content creation for places, venues, products and campaigns — TikTok and Instagram, shot on location.',
+      'Content creation for places, venues, products and campaigns on TikTok and Instagram, shot on location.',
     subject: 'Content creation collaboration with Nanadly',
     whatsappMessage:
       "Hi Nadiya! I'm interested in discussing a content creation collaboration with Nanadly.",

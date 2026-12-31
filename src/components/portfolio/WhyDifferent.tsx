@@ -1,4 +1,3 @@
-import { profile } from '../../data/profile'
 import { professionalHighlights } from '../../data/services'
 import { Reveal, StaggerWords } from '../motion/Reveal'
 import { CreativeOrnament } from '../shared/CreativeOrnament'
@@ -46,18 +45,20 @@ export function WhyDifferent() {
       aria-labelledby="why-different"
       className="paper-grain relative overflow-hidden bg-softpink py-section"
     >
+      {/* Ornaments live in the section's padding band and sit behind the
+          content, so they can never land on a line of text. */}
       <CreativeOrnament
         name="asterisk"
-        className="absolute top-[8%] left-[5%] hidden h-12 w-12 text-cherry/30 sm:block"
+        className="absolute top-8 left-[3%] -z-0 hidden h-12 w-12 text-cherry/30 sm:block"
         float
       />
       <CreativeOrnament
         name="arrow"
-        className="absolute right-[7%] bottom-[12%] hidden h-14 w-20 text-bubblegum lg:block"
+        className="absolute top-10 right-[4%] -z-0 hidden h-14 w-20 text-bubblegum/80 xl:block"
         rotate={-18}
       />
 
-      <div className="shell relative">
+      <div className="shell relative z-10">
         <div className="grid gap-12 lg:grid-cols-[1fr_0.95fr] lg:items-center lg:gap-16">
           {/* --- The argument --- */}
           <div>
@@ -207,15 +208,15 @@ function Diagram() {
               <p className="font-display text-base font-bold tracking-[-0.01em] text-ink">
                 {c.title}
               </p>
-              <p className="mt-0.5 text-sm text-ink/60">{c.note}</p>
+              <p className="mt-0.5 text-sm text-ink/70">{c.note}</p>
             </div>
           </li>
         ))}
       </ol>
 
-      <p className="mt-6 text-xs leading-relaxed text-ink/45 lg:mt-5">
-        {profile.fullName} works across all six. The creative direction experience is what connects
-        them.
+      <p className="mt-6 max-w-[42ch] text-sm leading-relaxed text-ink/70 lg:mt-5">
+        My experience in creative direction connects strategy, storytelling, design, and content
+        production.
       </p>
     </>
   )

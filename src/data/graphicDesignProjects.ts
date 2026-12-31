@@ -49,7 +49,7 @@ export const graphicDesignProjects: DesignProject[] = [
     client: 'Cipta Jaya Agrinusa / Cipta Jaya Pig Farm',
     industry: 'Agriculture & Livestock',
     description:
-      'Social media content design for a livestock business — educational and promotional posts that make a technical subject approachable.',
+      'Social media design for a livestock business, turning a technical subject into posts people actually stop for.',
     palette: 'Green, white and black, as supplied.',
     instagram: 'https://www.instagram.com/ciptajayafarm/',
     instagramHandle: '@ciptajayafarm',
@@ -86,7 +86,7 @@ export const graphicDesignProjects: DesignProject[] = [
     client: 'BRICKON Paving Block',
     industry: 'Construction & Building Materials',
     description:
-      'Campaign and product-education design for a paving block manufacturer — colour exploration, material benefits and seasonal promotion.',
+      'Campaign and product education design for a paving block manufacturer, covering colour exploration, material benefits and seasonal promotion.',
     palette: 'Orange, black and white, as supplied.',
     instagram: 'https://www.instagram.com/brickon.id/',
     instagramHandle: '@brickon.id',
@@ -123,7 +123,7 @@ export const graphicDesignProjects: DesignProject[] = [
     client: 'Roti Sandy',
     industry: 'F&B, Bakery & Local Business',
     description:
-      'Appetite-led social media design for a Madiun bakery — product hero shots, seasonal hampers and everyday promotion.',
+      'Appetite-led social media design for a Madiun bakery, from product hero shots to seasonal hampers and everyday promotion.',
     palette: 'Brown, cream and warm bakery tones, as supplied.',
     instagram: 'https://www.instagram.com/roti_sandy/',
     instagramHandle: '@roti_sandy',
@@ -158,6 +158,6 @@ export const graphicDesignProjects: DesignProject[] = [
 ]
 
 export const feedDisclaimer =
-  'Feed screenshots are shown as context for how the work sits on the client’s own account. They are not a claim that every post visible was designed by Nadiya, or that she manages the account.'
+  'The feed screenshot shows how my work sits on the client’s own account, among posts from the wider team.'
 
 export const graphicDesignClosing = 'And many more...'

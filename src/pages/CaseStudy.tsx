@@ -115,7 +115,7 @@ export default function CaseStudy() {
             </div>
             <span
               aria-hidden="true"
-              className="text-3xl text-ink/30 transition-all duration-500 group-hover:translate-x-2 group-hover:text-cherry"
+              className="text-3xl text-ink/65 transition-all duration-500 group-hover:translate-x-2 group-hover:text-cherry"
             >
               →
             </span>
@@ -217,7 +217,7 @@ function Media({ study }: { study: CaseStudyType }) {
                       className="w-full object-cover"
                     />
                     {img.caption ? (
-                      <figcaption className="mt-2 text-xs text-ink/55">{img.caption}</figcaption>
+                      <figcaption className="mt-2 text-xs text-ink/70">{img.caption}</figcaption>
                     ) : null}
                   </figure>
                 </MaskReveal>
@@ -270,7 +270,7 @@ function NotFoundStudy() {
         />
         <CreativeOrnament name="asterisk" className="mx-auto h-12 w-12 text-cherry" rotate={-12} />
         <h1 className="mt-6 text-h2">That case study isn’t here.</h1>
-        <p className="mt-4 text-ink/60">It may have been renamed or not published yet.</p>
+        <p className="mt-4 text-ink/70">It may have been renamed or not published yet.</p>
         <ActionLink to="/creative-director" variant="solid" className="mt-8">
           Back to the portfolio
         </ActionLink>

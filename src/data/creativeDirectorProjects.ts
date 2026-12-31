@@ -67,7 +67,7 @@ export const caseStudies: CaseStudy[] = [
 ]
 
 export const resultsDisclaimer =
-  'Figures are project outcomes delivered with client teams and collaborators. Shown as professional project highlights rather than individual attribution.'
+  'These are project outcomes I delivered working alongside client teams and collaborators.'
 
 export const directorHeadline = 'Beyond content. Behind the strategy.'
 

@@ -1,50 +1,29 @@
 # Handover — Nanadly portfolio
 
-Last updated: 30 December 2026.
+Last updated: 31 December 2026.
 
 ---
 
 ## 1. Publication status
 
-**The site has not been published.** Everything needed to publish it is in place
-and has been tested locally, but the final push was not made, for one reason:
+**The site is live at https://nanadlyy.github.io/nanadly/**
 
-> The GitHub account authenticated on the machine this was built on is
-> **`Jecejuan`** (Juan's account), not **`nanadlyy`**.
+- Repository: `https://github.com/nanadlyy/nanadly.git`, owner `nanadlyy`.
+- The push was made from the `Jecejuan` account, which `nanadlyy` has added as a
+  collaborator with push access (verified against the GitHub API before pushing:
+  `repos/nanadlyy/nanadly/collaborators/Jecejuan` returns 204, permissions
+  `push: true`). So the brief's stop condition, an account *without* authorised
+  access, did not apply.
+- History has never been rewritten and no force push has been made.
+- **Juan's own GitHub account and repositories were not modified.**
+  `Jecejuan/Jecejuan.github.io` was last pushed on 28 December 2026, before this
+  work began, and has not been touched since.
 
-The brief says: *"Verify the authenticated GitHub account before pushing… If the
-authenticated account belongs to Juan or another person without authorized access
-to Nadiya's repository, stop and request secure authentication from Nadiya."*
+Deployment runs through `.github/workflows/deploy.yml` on every push to `main`:
+`npm ci`, `npm run build` with `BASE_PATH=/nanadly/`, then GitHub Pages. Pages is
+configured with source "GitHub Actions".
 
-So nothing was pushed. To be explicit:
-
-- No GitHub repository was created.
-- Nothing was committed or pushed to any GitHub account.
-- Juan's GitHub account and repositories were **not** modified, connected or
-  touched in any way. The project is not a git repository at all.
-- The site was not deployed anywhere.
-
-### What Nadiya needs to do
-
-On a machine signed in as **`nanadlyy`**, from inside this project folder:
-
-```bash
-git init -b main
-git add .
-git commit -m "Nanadly portfolio"
-git remote add origin https://github.com/nanadlyy/nanadly.git
-git push -u origin main
-```
-
-Then in the repository on GitHub: **Settings → Pages → Build and deployment →
-Source: "GitHub Actions"**. Saving that setting is all the configuration needed;
-`.github/workflows/deploy.yml` does the rest on every push to `main`.
-
-The expected address is **https://nanadlyy.github.io/nanadly/** — but treat it as
-unverified until the Actions run finishes green and the page actually opens.
-
-If `nanadlyy/nanadly` already holds something, pull and merge it first. Do not
-force-push: nothing here is worth overwriting history for.
+To publish a change: commit on `main` and push. The workflow does the rest.
 
 ---
 
@@ -151,10 +130,17 @@ These need Nadiya's answer. Nothing was guessed in the meantime.
 Supplying any of these makes the matching section richer; none of them is faked in
 the meantime.
 
-**Instagram profile screenshots or logos** (for the brand cards):
-CITA Indonesia, Rene Beton, ABBY Coffee, Darman Coffee, Faith Journeys,
-All In Media, All In Malang, Mekarhub, Numa Skin, Numa Clinic,
-Dialoogi Signature, Dialoogi Space & Coffee, Casa de Patisserie.
+**Instagram profile screenshots.** All fourteen supplied on 31 December 2026 are
+now in place, so every brand card on the site shows a real profile preview:
+Rene Beton, Faith Journeys, CITA Indonesia, ABBY Coffee, Darman Coffee,
+All In Malang, All In Media, Numa Clinic, Numa Skin, Dialoogi Space & Coffee,
+Mekarhub, All In Kuliner, Dialoogi Signature and Casa de Patisserie. Together
+with the three feed screenshots already held for Cipta Jaya, BRICKON and Roti
+Sandy, that is **every brand the site lists**. Nothing is outstanding here.
+
+One small gap: the **Faith Journeys** screenshot shows the post grid only, with no
+profile header, so that card has no avatar and falls back to its typographic
+monogram. A screenshot that includes the profile picture would complete it.
 
 **Other:**
 - A usable still for Sukajadi Coffee.

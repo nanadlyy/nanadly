@@ -31,7 +31,7 @@ export default function ContentCreator() {
       <EditorialHero
         eyebrow={profile.roles.creator}
         headline={['Finding the', 'places worth', 'going to.']}
-        lede="Short-form video that helps people discover somewhere new — and gives brands a reason to be part of that discovery."
+        lede="Short-form video that helps people find somewhere new, and gives brands a reason to be part of that discovery."
         surface="softpink"
         meta={[
           { label: 'Handle', value: profile.links.tiktok.handle },
@@ -66,7 +66,7 @@ function Pillars() {
   return (
     <section aria-labelledby="pillars" className="py-section">
       <div className="shell">
-        <SectionHeading eyebrow="Content categories" title="What she" accent="covers." ornament />
+        <SectionHeading eyebrow="Content categories" title="What I" accent="cover." ornament />
         <h2 id="pillars" className="sr-only">
           Content categories
         </h2>
@@ -163,9 +163,9 @@ function Gallery() {
             Video portfolio
           </h2>
           <Reveal delay={0.1}>
-            <p className="max-w-[34ch] text-sm leading-relaxed text-ink/60">
-              Every card opens a player on this page, and the original post is always one click
-              away. Search by name, filter by niche, or sort by views.
+            <p className="max-w-[34ch] text-sm leading-relaxed text-ink/70">
+              Every card plays right here, and the original post is always one click away.
+              Search by name, filter by niche, or sort by views.
             </p>
           </Reveal>
         </div>
@@ -183,12 +183,12 @@ function Coverage() {
     <section aria-labelledby="coverage" className="py-section">
       <div className="shell">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading eyebrow="Nanadly’s travel journal" title={coverageTitle} as="h2" />
+          <SectionHeading eyebrow="My travel journal" title={coverageTitle} as="h2" />
           <h2 id="coverage" className="sr-only">
             Coverage
           </h2>
           <Reveal delay={0.1}>
-            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-ink/60">
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-ink/70">
               <li className="flex items-center gap-2">
                 <span aria-hidden="true" className="inline-block h-3 w-2.5 bg-cherry [clip-path:polygon(50%_100%,0_35%,50%_0,100%_35%)]" />
                 Home base

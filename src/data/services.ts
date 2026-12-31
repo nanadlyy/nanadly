@@ -14,7 +14,7 @@ export const creatorServices: string[] = [
 ]
 
 export const creatorServicesNote =
-  'Collaboration deliverables depend on the campaign objectives — format, volume and usage are scoped per project. Media kit and rate card available on request.'
+  'What I deliver depends on what the campaign needs. Format, volume and usage are scoped per project, and my media kit and rate card are available on request.'
 
 export const creatorServicesCta = 'Let’s Work Together.'
 
@@ -30,7 +30,7 @@ export const directorServices: string[] = [
 ]
 
 export const directorServicesNote =
-  'Support for brands from strategic idea development through to creative execution — concept, direction, production and evaluation under one line of thinking.'
+  'I work with brands from the first strategic idea through to finished execution, keeping concept, direction, production and evaluation on one line of thinking.'
 
 export const directorServicesCta = 'Let’s Build Something Meaningful.'
 
